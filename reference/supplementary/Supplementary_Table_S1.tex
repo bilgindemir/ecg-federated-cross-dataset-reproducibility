@@ -1,0 +1,62 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=20mm]{geometry}
+\usepackage{booktabs,amsmath}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\thetable}{S\arabic{table}}
+\begin{document}
+\begin{center}
+{\Large\bfseries Supplementary Material}\\[6pt]
+{\large A Comparative Study of Federated Learning Methods for ECG Classification Under Cross-Dataset Heterogeneity}
+\end{center}
+\begin{table}[!ht]
+\centering
+\caption{Canonical dense $D_1$ held-out test performance, reported as mean $\pm$ sample standard deviation across ten seeds (0--9) per federated optimizer. Threshold-dependent metrics use seed- and domain-specific thresholds selected by maximizing MCC on the corresponding $D_2$ validation partition and applied unchanged to $D_1$ test predictions.}
+\label{tab:s1_dense}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{llcccc}
+\toprule
+\multicolumn{6}{l}{\textbf{A. Discrimination and decision performance}}\\
+\midrule
+Dataset & Method & ROC-AUC & PR-AUC & MCC & F1 \\
+\midrule
+PTB-XL & FedAvg  & $0.9130\pm0.0054$ & $0.9429\pm0.0035$ & $0.6666\pm0.0155$ & $0.8384\pm0.0138$ \\
+ & FedAvgM & $0.8902\pm0.0183$ & $0.9239\pm0.0109$ & $0.6214\pm0.0351$ & $0.8166\pm0.0259$ \\
+ & FedProx & $0.8884\pm0.0051$ & $0.9239\pm0.0038$ & $0.6054\pm0.0134$ & $0.8052\pm0.0180$ \\
+ & FedAdam & $0.8589\pm0.0160$ & $0.9001\pm0.0127$ & $0.5567\pm0.0336$ & $0.7903\pm0.0202$ \\
+\midrule
+INCART & FedAvg & $0.7758\pm0.0269$ & $0.7028\pm0.0283$ & $0.3111\pm0.1596$ & $0.5295\pm0.2743$ \\
+ & FedAvgM & $0.7931\pm0.0538$ & $0.7309\pm0.0857$ & $0.3776\pm0.0859$ & $0.6043\pm0.0721$ \\
+ & FedProx & $0.7338\pm0.0374$ & $0.6492\pm0.0382$ & $0.2693\pm0.0815$ & $0.5622\pm0.0770$ \\
+ & FedAdam & $0.8215\pm0.0250$ & $0.7788\pm0.0357$ & $0.4635\pm0.0631$ & $0.7016\pm0.0492$ \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{tabular}{llcccc}
+\toprule
+\multicolumn{6}{l}{\textbf{B. Additional threshold-dependent metrics}}\\
+\midrule
+Dataset & Method & Balanced acc. & Sensitivity & PPV & Accuracy \\
+\midrule
+PTB-XL & FedAvg & $0.8371\pm0.0085$ & $0.7757\pm0.0266$ & $0.9128\pm0.0065$ & $0.8276\pm0.0112$ \\
+ & FedAvgM & $0.8138\pm0.0180$ & $0.7559\pm0.0473$ & $0.8899\pm0.0126$ & $0.8048\pm0.0220$ \\
+ & FedProx & $0.8054\pm0.0076$ & $0.7369\pm0.0417$ & $0.8900\pm0.0199$ & $0.7948\pm0.0121$ \\
+ & FedAdam & $0.7814\pm0.0172$ & $0.7370\pm0.0336$ & $0.8530\pm0.0185$ & $0.7745\pm0.0184$ \\
+\midrule
+INCART & FedAvg & $0.6411\pm0.0870$ & $0.5633\pm0.3534$ & $0.6647\pm0.0720$ & $0.6453\pm0.0759$ \\
+ & FedAvgM & $0.6740\pm0.0394$ & $0.5290\pm0.1286$ & $0.7474\pm0.1027$ & $0.6819\pm0.0381$ \\
+ & FedProx & $0.6297\pm0.0428$ & $0.5046\pm0.1119$ & $0.6459\pm0.0355$ & $0.6365\pm0.0394$ \\
+ & FedAdam & $0.7283\pm0.0333$ & $0.6758\pm0.0878$ & $0.7382\pm0.0430$ & $0.7311\pm0.0322$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+\small
+\textbf{Evaluation scope.} PTB-XL: 2,108,366 windows from 2,158 recordings and 1,877 patients. INCART: 262,144 windows from 16 recordings and seven patients, with $\tau=0.05$. The dense evaluation uses the same held-out source recordings and trained checkpoints as the standard $D_2$ evaluation and is a descriptive segmentation-sensitivity analysis. Standard deviations describe variation across seeds conditional on the fixed partitions, not independent patient-level uncertainty.
+
+\textbf{Metric definitions.} PR-AUC is implemented as average precision; MCC denotes Matthews correlation coefficient; PPV denotes positive predictive value. All metrics are reported on the unit scale.
+
+\textbf{Reproducibility inputs.} \href{https://github.com/bilgindemir/ecg-federated-cross-dataset-reproducibility/blob/v1.0.0/reference/study/d1_canonical_10seed_restart_safe_rows.csv}{Seed-level D1 evaluation rows}; \href{https://github.com/bilgindemir/ecg-federated-cross-dataset-reproducibility/blob/v1.0.0/reference/study/d1_canonical_10seed_summary.csv}{archived summary}; \href{https://github.com/bilgindemir/ecg-federated-cross-dataset-reproducibility/blob/v1.0.0/reference/study/decision_threshold_tuning_runs.csv}{validation-selected thresholds} (repository release v1.0.0).
+\end{document}
