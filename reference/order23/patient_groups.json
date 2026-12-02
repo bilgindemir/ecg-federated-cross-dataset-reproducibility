@@ -1,0 +1,50 @@
+{
+  "canonical_id": "9d68265b9e8940c9c1b1",
+  "design": "fixed label-independent shuffle seed 23001; explicit assignments authoritative",
+  "groups": [
+    [
+      1,
+      2,
+      4,
+      7,
+      24,
+      25,
+      30
+    ],
+    [
+      11,
+      12,
+      13,
+      17,
+      23,
+      29
+    ],
+    [
+      5,
+      10,
+      14,
+      16,
+      19,
+      21,
+      32
+    ],
+    [
+      6,
+      8,
+      9,
+      18,
+      27,
+      31
+    ],
+    [
+      3,
+      15,
+      20,
+      22,
+      26,
+      28
+    ]
+  ],
+  "test_group": "i",
+  "validation_group": "(i+1)%5"
+}

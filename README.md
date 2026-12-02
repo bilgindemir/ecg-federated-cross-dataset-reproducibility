@@ -31,6 +31,7 @@ manifests/            Fixed 75-record INCART patient/split assignment
 reference/runs/       Canonical configurations, training histories and selected checkpoints
 reference/dense/      INCART window manifest and FedAvg seed-0 window predictions
 reference/study/      Published seed-level metrics, thresholds and summaries
+reference/order23/    Five-partition run evidence and Supplementary Tables S2–S6
 provenance/           Implementation-test and reference-verification reports
 scripts/              Reference verification and timing-summary commands
 tests/                Automated implementation and protocol tests
@@ -265,6 +266,17 @@ This command summarizes local execution histories and calculates `sum(max(client
 
 The historical multi-region Flower setup used four clients and 66,426 training windows, as documented by the [client-export manifest](reference/timing/table16_client_manifest.csv). The deployment scripts, complete timing logs, dependency versions, and infrastructure definitions are unavailable. See the [table index](docs/TABLES.md) for the scope of Tables 15 and 16 and the separate matched-work control.
 
+### Five patient-disjoint INCART partitions (Supplementary Tables S2–S6)
+
+The D2 sensitivity study rotates 32 INCART patients across five prespecified partitions, retains the PTB-XL folds, and evaluates four optimizers over seeds 0–2. The 60 runs completed 1,200 rounds. The [supplementary index](reference/order23/README.md) links each PDF to its LaTeX source, machine-readable tables and underlying evidence. The [original run plan](reference/order23/run_plan.json) records the configuration for each run.
+
+Verify the archived results offline on a CPU. The second command also reads the original checkpoints, training histories, partition manifests, validation thresholds and held-out predictions.
+
+```bash
+python scripts/verify_order23.py
+python scripts/verify_order23.py --evidence
+```
+
 ## Additional robustness and calibration analyses
 
 The following commands evaluate fixed checkpoints or source signals. Results are written to `work/study/supplementary/`. They do not select new canonical hyperparameters or modify the patient split.
@@ -364,7 +376,7 @@ Manuscript historical timing: centralized five epochs 191.23 s, sequential FL 20
 
 ## Citation and licensing
 
-When using this repository, cite the software version used, the accompanying manuscript, and the dataset publications linked above. The [v1.0.0 Zenodo record](https://doi.org/10.5281/zenodo.24514278) archives the original release. For the additional checkpoint and dense-evaluation files on this branch, identify the Git commit you used. See [CITATION.cff](CITATION.cff) for the software citation metadata.
+When using this repository, cite the software version used, the accompanying manuscript, and the dataset publications linked above. The [v1.0.0 Zenodo record](https://doi.org/10.5281/zenodo.24514278) archives the original release. For supplementary results or checkpoints added after v1.0.0, cite the specific Git commit or the later archived release that contains them. See [CITATION.cff](CITATION.cff) for the software citation metadata.
 
 A code license has not yet been specified. Dataset use remains subject to the respective PhysioNet license and citation requirements.
 

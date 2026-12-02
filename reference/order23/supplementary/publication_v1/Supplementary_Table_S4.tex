@@ -1,0 +1,92 @@
+
+\documentclass[10pt,a4paper]{article}
+\usepackage[landscape,margin=18mm]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage[T1]{fontenc}
+
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\LTpre}{4pt}
+\setlength{\LTpost}{4pt}
+\setlength{\parindent}{0pt}
+\pagestyle{plain}
+
+\begin{document}
+
+{\small\itshape Supplementary material for:
+A Comparative Study of Federated Learning Methods
+for ECG Classification Under Cross-Dataset Heterogeneity}
+\par\medskip
+
+\small
+
+\section*{Supplementary Table S4. Comparison of original and multi-partition results}
+The original comparison uses ten seeds (0--9), whereas the matched reference uses seeds 0--2 from the same fixed partition. The five-partition results are summarized across partition-level means calculated from three seeds per configuration. Standard deviations for the original and matched references describe training-seed variability; standard deviations for the five-partition analysis describe between-partition variability. The final column reports the five-partition mean minus the matched three-seed reference. These contrasts are descriptive.\par
+\medskip
+\begin{longtable}{@{}lllccccc@{}}
+\toprule
+Domain & Metric & Method & Original (10 seeds) & Matched (3 seeds) & Five partitions & Partition range & Matched difference \\
+\midrule
+\endfirsthead
+\toprule
+Domain & Metric & Method & Original (10 seeds) & Matched (3 seeds) & Five partitions & Partition range & Matched difference \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{\footnotesize Continued on next page} \\
+\endfoot
+\bottomrule
+\endlastfoot
+PTB-XL & ROC-AUC & FedAvg & $0.9111\pm0.0063$ & $0.9113\pm0.0034$ & $0.9104\pm0.0032$ & $[0.9050, 0.9131]$ & -0.0009 \\
+PTB-XL & ROC-AUC & FedAvgM & $0.8882\pm0.0178$ & $0.8938\pm0.0121$ & $0.8869\pm0.0145$ & $[0.8659, 0.9069]$ & -0.0069 \\
+PTB-XL & ROC-AUC & FedProx & $0.8847\pm0.0047$ & $0.8837\pm0.0028$ & $0.8821\pm0.0043$ & $[0.8779, 0.8874]$ & -0.0016 \\
+PTB-XL & ROC-AUC & FedAdam & $0.8528\pm0.0162$ & $0.8588\pm0.0221$ & $0.8452\pm0.0071$ & $[0.8381, 0.8529]$ & -0.0135 \\
+PTB-XL & PR-AUC & FedAvg & $0.9412\pm0.0042$ & $0.9416\pm0.0017$ & $0.9412\pm0.0022$ & $[0.9382, 0.9437]$ & -0.0004 \\
+PTB-XL & PR-AUC & FedAvgM & $0.9216\pm0.0104$ & $0.9255\pm0.0049$ & $0.9236\pm0.0090$ & $[0.9105, 0.9360]$ & -0.0019 \\
+PTB-XL & PR-AUC & FedProx & $0.9206\pm0.0036$ & $0.9200\pm0.0016$ & $0.9190\pm0.0032$ & $[0.9156, 0.9228]$ & -0.0010 \\
+PTB-XL & PR-AUC & FedAdam & $0.8914\pm0.0133$ & $0.8984\pm0.0165$ & $0.8835\pm0.0125$ & $[0.8632, 0.8954]$ & -0.0149 \\
+PTB-XL & MCC (fixed) & FedAvg & $0.6087\pm0.0314$ & $0.6041\pm0.0377$ & $0.5979\pm0.0267$ & $[0.5663, 0.6283]$ & -0.0062 \\
+PTB-XL & MCC (fixed) & FedAvgM & $0.5128\pm0.1262$ & $0.5275\pm0.1391$ & $0.5280\pm0.0107$ & $[0.5176, 0.5410]$ & +0.0005 \\
+PTB-XL & MCC (fixed) & FedProx & $0.5698\pm0.0214$ & $0.5655\pm0.0298$ & $0.5717\pm0.0120$ & $[0.5548, 0.5852]$ & +0.0063 \\
+PTB-XL & MCC (fixed) & FedAdam & $0.1884\pm0.1586$ & $0.2501\pm0.0587$ & $0.1590\pm0.0829$ & $[0.0553, 0.2396]$ & -0.0911 \\
+PTB-XL & MCC (tuned) & FedAvg & $0.6612\pm0.0168$ & $0.6609\pm0.0044$ & $0.6649\pm0.0106$ & $[0.6508, 0.6772]$ & +0.0041 \\
+PTB-XL & MCC (tuned) & FedAvgM & $0.6167\pm0.0356$ & $0.6325\pm0.0241$ & $0.6156\pm0.0276$ & $[0.5829, 0.6592]$ & -0.0169 \\
+PTB-XL & MCC (tuned) & FedProx & $0.5992\pm0.0108$ & $0.5983\pm0.0017$ & $0.5891\pm0.0063$ & $[0.5797, 0.5947]$ & -0.0092 \\
+PTB-XL & MCC (tuned) & FedAdam & $0.5471\pm0.0348$ & $0.5542\pm0.0492$ & $0.5357\pm0.0150$ & $[0.5189, 0.5509]$ & -0.0185 \\
+PTB-XL & F1-score (fixed) & FedAvg & $0.7615\pm0.0377$ & $0.7543\pm0.0482$ & $0.7466\pm0.0321$ & $[0.7075, 0.7789]$ & -0.0077 \\
+PTB-XL & F1-score (fixed) & FedAvgM & $0.7988\pm0.0376$ & $0.8066\pm0.0243$ & $0.7430\pm0.0353$ & $[0.6877, 0.7791]$ & -0.0636 \\
+PTB-XL & F1-score (fixed) & FedProx & $0.7480\pm0.0298$ & $0.7378\pm0.0430$ & $0.7573\pm0.0153$ & $[0.7350, 0.7749]$ & +0.0195 \\
+PTB-XL & F1-score (fixed) & FedAdam & $0.3246\pm0.3034$ & $0.4482\pm0.2600$ & $0.4244\pm0.2228$ & $[0.2497, 0.7604]$ & -0.0238 \\
+PTB-XL & F1-score (tuned) & FedAvg & $0.8377\pm0.0136$ & $0.8386\pm0.0028$ & $0.8389\pm0.0053$ & $[0.8327, 0.8455]$ & +0.0003 \\
+PTB-XL & F1-score (tuned) & FedAvgM & $0.8166\pm0.0257$ & $0.8246\pm0.0150$ & $0.8060\pm0.0222$ & $[0.7821, 0.8404]$ & -0.0186 \\
+PTB-XL & F1-score (tuned) & FedProx & $0.8052\pm0.0167$ & $0.8154\pm0.0038$ & $0.8079\pm0.0044$ & $[0.8010, 0.8130]$ & -0.0074 \\
+PTB-XL & F1-score (tuned) & FedAdam & $0.7910\pm0.0207$ & $0.7973\pm0.0152$ & $0.7781\pm0.0068$ & $[0.7669, 0.7848]$ & -0.0191 \\
+INCART & ROC-AUC & FedAvg & $0.7756\pm0.0267$ & $0.7705\pm0.0204$ & $0.7240\pm0.0997$ & $[0.5968, 0.8565]$ & -0.0465 \\
+INCART & ROC-AUC & FedAvgM & $0.7924\pm0.0544$ & $0.7792\pm0.0746$ & $0.7213\pm0.1128$ & $[0.5650, 0.8480]$ & -0.0579 \\
+INCART & ROC-AUC & FedProx & $0.7344\pm0.0375$ & $0.7712\pm0.0117$ & $0.7668\pm0.1095$ & $[0.6031, 0.8905]$ & -0.0043 \\
+INCART & ROC-AUC & FedAdam & $0.8216\pm0.0243$ & $0.8188\pm0.0101$ & $0.7748\pm0.1187$ & $[0.6288, 0.8989]$ & -0.0440 \\
+INCART & PR-AUC & FedAvg & $0.7047\pm0.0280$ & $0.6965\pm0.0270$ & $0.6061\pm0.2094$ & $[0.3125, 0.7991]$ & -0.0904 \\
+INCART & PR-AUC & FedAvgM & $0.7319\pm0.0860$ & $0.7392\pm0.0846$ & $0.5980\pm0.2337$ & $[0.2969, 0.8484]$ & -0.1412 \\
+INCART & PR-AUC & FedProx & $0.6520\pm0.0377$ & $0.6890\pm0.0162$ & $0.6486\pm0.2414$ & $[0.2902, 0.8469]$ & -0.0404 \\
+INCART & PR-AUC & FedAdam & $0.7803\pm0.0348$ & $0.7745\pm0.0075$ & $0.6317\pm0.2485$ & $[0.2985, 0.9000]$ & -0.1427 \\
+INCART & MCC (fixed) & FedAvg & $0.4163\pm0.0503$ & $0.4031\pm0.0327$ & $0.3335\pm0.2123$ & $[0.0370, 0.6354]$ & -0.0696 \\
+INCART & MCC (fixed) & FedAvgM & $0.4123\pm0.0872$ & $0.3361\pm0.0919$ & $0.2470\pm0.1710$ & $[0.0144, 0.4730]$ & -0.0891 \\
+INCART & MCC (fixed) & FedProx & $0.3854\pm0.0668$ & $0.4352\pm0.0644$ & $0.3050\pm0.0991$ & $[0.2169, 0.4416]$ & -0.1301 \\
+INCART & MCC (fixed) & FedAdam & $0.1992\pm0.1799$ & $0.2148\pm0.1687$ & $0.1631\pm0.1134$ & $[0.0558, 0.3539]$ & -0.0517 \\
+INCART & MCC (tuned) & FedAvg & $0.3110\pm0.1578$ & $0.2678\pm0.2082$ & $0.2899\pm0.1994$ & $[0.0241, 0.5683]$ & +0.0221 \\
+INCART & MCC (tuned) & FedAvgM & $0.3767\pm0.0857$ & $0.3363\pm0.0775$ & $0.3094\pm0.1724$ & $[0.0275, 0.4516]$ & -0.0269 \\
+INCART & MCC (tuned) & FedProx & $0.2707\pm0.0830$ & $0.3128\pm0.0143$ & $0.3418\pm0.1439$ & $[0.1178, 0.4781]$ & +0.0290 \\
+INCART & MCC (tuned) & FedAdam & $0.4639\pm0.0636$ & $0.4541\pm0.0401$ & $0.4067\pm0.2166$ & $[0.1434, 0.6155]$ & -0.0474 \\
+INCART & F1-score (fixed) & FedAvg & $0.7009\pm0.0384$ & $0.6891\pm0.0524$ & $0.6161\pm0.1663$ & $[0.4118, 0.7874]$ & -0.0731 \\
+INCART & F1-score (fixed) & FedAvgM & $0.7232\pm0.0352$ & $0.6909\pm0.0423$ & $0.5780\pm0.1575$ & $[0.3934, 0.7462]$ & -0.1129 \\
+INCART & F1-score (fixed) & FedProx & $0.7143\pm0.0272$ & $0.7358\pm0.0230$ & $0.6182\pm0.1375$ & $[0.4250, 0.7540]$ & -0.1176 \\
+INCART & F1-score (fixed) & FedAdam & $0.3577\pm0.2737$ & $0.4643\pm0.1603$ & $0.4336\pm0.2442$ & $[0.2128, 0.7428]$ & -0.0307 \\
+INCART & F1-score (tuned) & FedAvg & $0.5295\pm0.2749$ & $0.4714\pm0.3719$ & $0.5396\pm0.1493$ & $[0.3740, 0.7385]$ & +0.0682 \\
+INCART & F1-score (tuned) & FedAvgM & $0.6054\pm0.0711$ & $0.5753\pm0.0925$ & $0.5644\pm0.1055$ & $[0.4501, 0.6916]$ & -0.0109 \\
+INCART & F1-score (tuned) & FedProx & $0.5637\pm0.0782$ & $0.5908\pm0.0255$ & $0.6040\pm0.1448$ & $[0.3707, 0.7285]$ & +0.0132 \\
+INCART & F1-score (tuned) & FedAdam & $0.7029\pm0.0496$ & $0.6919\pm0.0248$ & $0.6173\pm0.1739$ & $[0.3807, 0.7695]$ & -0.0746 \\
+\end{longtable}
+\end{document}

@@ -1,5 +1,7 @@
 # Supplementary reference outputs
 
+[Supplementary Table S1](Supplementary_Table_S1.pdf) covers canonical dense D1 test performance. [Supplementary Tables S2–S6](../order23/README.md) cover the five-partition INCART sensitivity analysis, with full-precision data and archived run evidence.
+
 These CSVs contain the numerical tables supplied with the completed supplementary analyses. Values retain the displayed decimal precision; they are not full-precision prediction exports. Repeated summary rows were deduplicated by scenario, removed patient and method. Machine-specific checkpoint paths were omitted; checkpoint and transfer-source SHA-256 values are retained.
 
 The patient-score matrix, all 80 per-seed threshold rows, full signal-quality lead tables and full patient-removal per-seed rows were not available as complete displayed tables. The corresponding commands regenerate them from public data and trained checkpoints. No values have been filled in for unavailable outputs.

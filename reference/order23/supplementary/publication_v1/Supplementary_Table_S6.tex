@@ -1,0 +1,79 @@
+
+\documentclass[10pt,a4paper]{article}
+\usepackage[landscape,margin=18mm]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage[T1]{fontenc}
+
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\LTpre}{4pt}
+\setlength{\LTpost}{4pt}
+\setlength{\parindent}{0pt}
+\pagestyle{plain}
+
+\begin{document}
+
+{\small\itshape Supplementary material for:
+A Comparative Study of Federated Learning Methods
+for ECG Classification Under Cross-Dataset Heterogeneity}
+\par\medskip
+
+\small
+
+\section*{Supplementary Table S6A. Validation-selected threshold transfer}
+MCC differences are calculated as validation-tuned MCC minus fixed-threshold MCC on held-out test data. Values are averaged across three matched seeds within each partition and then summarized across five partitions. Positive differences indicate improved held-out MCC. Improved-run counts refer to the 15 training runs per optimizer and domain.\par
+\medskip
+\begin{longtable}{@{}llcccc@{}}
+\toprule
+Domain & Method & MCC difference & Partition range & Improved partitions & Improved runs \\
+\midrule
+\endfirsthead
+\toprule
+Domain & Method & MCC difference & Partition range & Improved partitions & Improved runs \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\footnotesize Continued on next page} \\
+\endfoot
+\bottomrule
+\endlastfoot
+PTB-XL & FedAvg & $+0.0670\pm0.0232$ & $[+0.0490, +0.1039]$ & 5/5 & 15/15 \\
+PTB-XL & FedAvgM & $+0.0876\pm0.0349$ & $[+0.0419, +0.1359]$ & 5/5 & 15/15 \\
+PTB-XL & FedProx & $+0.0174\pm0.0097$ & $[+0.0090, +0.0313]$ & 5/5 & 14/15 \\
+PTB-XL & FedAdam & $+0.3766\pm0.0958$ & $[+0.2794, +0.4899]$ & 5/5 & 14/15 \\
+INCART & FedAvg & $-0.0437\pm0.0552$ & $[-0.1304, -0.0024]$ & 0/5 & 3/15 \\
+INCART & FedAvgM & $+0.0623\pm0.0750$ & $[-0.0214, +0.1490]$ & 4/5 & 9/15 \\
+INCART & FedProx & $+0.0368\pm0.0883$ & $[-0.1015, +0.1371]$ & 4/5 & 10/15 \\
+INCART & FedAdam & $+0.2437\pm0.1841$ & $[-0.0150, +0.4543]$ & 4/5 & 11/15 \\
+\end{longtable}
+\clearpage
+\section*{Supplementary Table S6B. Probability saturation diagnostics}
+Percentages of saved test predictions at exactly zero or one and within 0.000001 of either endpoint. Near-zero and near-one percentages include exact endpoint predictions. Fractions are first averaged across three seeds per partition and then summarized as mean and sample standard deviation across five partitions. These diagnostics characterize probability saturation, not calibration error directly.\par
+\medskip
+\begin{longtable}{@{}llcccc@{}}
+\toprule
+Domain & Method & Exact zero (\%) & Exact one (\%) & Near zero (\%) & Near one (\%) \\
+\midrule
+\endfirsthead
+\toprule
+Domain & Method & Exact zero (\%) & Exact one (\%) & Near zero (\%) & Near one (\%) \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\footnotesize Continued on next page} \\
+\endfoot
+\bottomrule
+\endlastfoot
+PTB-XL & FedAvg & $0.0000\pm0.0000$ & $0.1128\pm0.0629$ & $0.0000\pm0.0000$ & $0.3012\pm0.1506$ \\
+PTB-XL & FedAvgM & $0.0000\pm0.0000$ & $5.6889\pm1.0610$ & $0.5190\pm1.1476$ & $8.2762\pm1.4583$ \\
+PTB-XL & FedProx & $0.0000\pm0.0000$ & $0.0000\pm0.0000$ & $0.0000\pm0.0000$ & $0.0000\pm0.0000$ \\
+PTB-XL & FedAdam & $0.0185\pm0.0414$ & $8.6175\pm13.0520$ & $20.6040\pm18.1597$ & $14.9243\pm22.0998$ \\
+INCART & FedAvg & $0.0000\pm0.0000$ & $0.2285\pm0.2326$ & $0.0007\pm0.0016$ & $0.4486\pm0.3716$ \\
+INCART & FedAvgM & $0.0000\pm0.0000$ & $9.5805\pm4.1270$ & $0.1037\pm0.1250$ & $13.4467\pm4.3499$ \\
+INCART & FedProx & $0.0000\pm0.0000$ & $0.0117\pm0.0261$ & $0.0000\pm0.0000$ & $0.0216\pm0.0380$ \\
+INCART & FedAdam & $0.0000\pm0.0000$ & $15.6292\pm16.2176$ & $12.2090\pm14.8356$ & $23.8870\pm25.1571$ \\
+\end{longtable}
+\end{document}

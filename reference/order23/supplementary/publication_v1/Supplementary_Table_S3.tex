@@ -1,0 +1,84 @@
+
+\documentclass[10pt,a4paper]{article}
+\usepackage[landscape,margin=18mm]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage[T1]{fontenc}
+
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\LTpre}{4pt}
+\setlength{\LTpost}{4pt}
+\setlength{\parindent}{0pt}
+\pagestyle{plain}
+
+\begin{document}
+
+{\small\itshape Supplementary material for:
+A Comparative Study of Federated Learning Methods
+for ECG Classification Under Cross-Dataset Heterogeneity}
+\par\medskip
+
+\small
+
+\section*{Supplementary Table S3. Partition-level optimizer performance}
+Mean and sample standard deviation across three matched random seeds (0--2) within each partition configuration. PR-AUC is calculated as average precision. Fixed MCC uses a threshold of 0.5; tuned MCC uses domain-specific validation-selected thresholds. Lower Brier scores indicate better probabilistic prediction accuracy.\par
+\medskip
+\begin{longtable}{@{}lllccccc@{}}
+\toprule
+Domain & Partition & Method & ROC-AUC & PR-AUC & Fixed MCC & Tuned MCC & Brier score \\
+\midrule
+\endfirsthead
+\toprule
+Domain & Partition & Method & ROC-AUC & PR-AUC & Fixed MCC & Tuned MCC & Brier score \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{\footnotesize Continued on next page} \\
+\endfoot
+\bottomrule
+\endlastfoot
+PTB-XL & 1 & FedAvg & $0.9050\pm0.0031$ & $0.9382\pm0.0016$ & $0.5746\pm0.0192$ & $0.6508\pm0.0079$ & $0.1859\pm0.0158$ \\
+PTB-XL & 1 & FedAvgM & $0.8870\pm0.0162$ & $0.9229\pm0.0129$ & $0.5379\pm0.1000$ & $0.6076\pm0.0463$ & $0.2095\pm0.1019$ \\
+PTB-XL & 1 & FedProx & $0.8820\pm0.0042$ & $0.9194\pm0.0026$ & $0.5669\pm0.0270$ & $0.5903\pm0.0068$ & $0.1656\pm0.0218$ \\
+PTB-XL & 1 & FedAdam & $0.8381\pm0.0087$ & $0.8859\pm0.0041$ & $0.2204\pm0.2233$ & $0.5201\pm0.0133$ & $0.4592\pm0.1714$ \\
+PTB-XL & 2 & FedAvg & $0.9121\pm0.0011$ & $0.9423\pm0.0013$ & $0.6167\pm0.0207$ & $0.6687\pm0.0045$ & $0.1602\pm0.0174$ \\
+PTB-XL & 2 & FedAvgM & $0.9069\pm0.0060$ & $0.9360\pm0.0010$ & $0.5233\pm0.1766$ & $0.6592\pm0.0099$ & $0.2105\pm0.0743$ \\
+PTB-XL & 2 & FedProx & $0.8855\pm0.0001$ & $0.9213\pm0.0004$ & $0.5852\pm0.0037$ & $0.5946\pm0.0045$ & $0.1539\pm0.0031$ \\
+PTB-XL & 2 & FedAdam & $0.8528\pm0.0066$ & $0.8954\pm0.0034$ & $0.0862\pm0.0832$ & $0.5509\pm0.0099$ & $0.5051\pm0.0756$ \\
+PTB-XL & 3 & FedAvg & $0.9131\pm0.0017$ & $0.9437\pm0.0015$ & $0.6283\pm0.0216$ & $0.6772\pm0.0104$ & $0.1567\pm0.0108$ \\
+PTB-XL & 3 & FedAvgM & $0.8890\pm0.0210$ & $0.9247\pm0.0123$ & $0.5176\pm0.0252$ & $0.6142\pm0.0514$ & $0.2022\pm0.0456$ \\
+PTB-XL & 3 & FedProx & $0.8779\pm0.0059$ & $0.9160\pm0.0049$ & $0.5708\pm0.0117$ & $0.5797\pm0.0185$ & $0.1702\pm0.0108$ \\
+PTB-XL & 3 & FedAdam & $0.8413\pm0.0394$ & $0.8813\pm0.0252$ & $0.2396\pm0.2666$ & $0.5189\pm0.0800$ & $0.3707\pm0.1646$ \\
+PTB-XL & 4 & FedAvg & $0.9118\pm0.0022$ & $0.9419\pm0.0008$ & $0.5663\pm0.0434$ & $0.6702\pm0.0088$ & $0.2012\pm0.0320$ \\
+PTB-XL & 4 & FedAvgM & $0.8659\pm0.0273$ & $0.9105\pm0.0179$ & $0.5410\pm0.0786$ & $0.5829\pm0.0619$ & $0.1990\pm0.0825$ \\
+PTB-XL & 4 & FedProx & $0.8779\pm0.0049$ & $0.9156\pm0.0038$ & $0.5548\pm0.0152$ & $0.5862\pm0.0115$ & $0.1728\pm0.0060$ \\
+PTB-XL & 4 & FedAdam & $0.8529\pm0.0070$ & $0.8916\pm0.0078$ & $0.0553\pm0.0630$ & $0.5452\pm0.0135$ & $0.5041\pm0.1038$ \\
+PTB-XL & 5 & FedAvg & $0.9099\pm0.0028$ & $0.9399\pm0.0009$ & $0.6034\pm0.0274$ & $0.6576\pm0.0037$ & $0.1674\pm0.0210$ \\
+PTB-XL & 5 & FedAvgM & $0.8859\pm0.0148$ & $0.9239\pm0.0101$ & $0.5203\pm0.1441$ & $0.6141\pm0.0301$ & $0.2352\pm0.1476$ \\
+PTB-XL & 5 & FedProx & $0.8874\pm0.0023$ & $0.9228\pm0.0017$ & $0.5809\pm0.0069$ & $0.5947\pm0.0083$ & $0.1565\pm0.0072$ \\
+PTB-XL & 5 & FedAdam & $0.8410\pm0.0103$ & $0.8632\pm0.0096$ & $0.1936\pm0.3353$ & $0.5431\pm0.0376$ & $0.3479\pm0.1295$ \\
+INCART & 1 & FedAvg & $0.6612\pm0.0150$ & $0.3125\pm0.0168$ & $0.3054\pm0.0381$ & $0.3030\pm0.0514$ & $0.3699\pm0.0405$ \\
+INCART & 1 & FedAvgM & $0.6756\pm0.0403$ & $0.2969\pm0.0280$ & $0.1608\pm0.0299$ & $0.2936\pm0.1038$ & $0.5050\pm0.1630$ \\
+INCART & 1 & FedProx & $0.6031\pm0.0230$ & $0.2902\pm0.0252$ & $0.2192\pm0.0440$ & $0.1178\pm0.0570$ & $0.4204\pm0.0169$ \\
+INCART & 1 & FedAdam & $0.6288\pm0.0466$ & $0.2985\pm0.0445$ & $0.1584\pm0.0142$ & $0.1434\pm0.0387$ & $0.2736\pm0.1078$ \\
+INCART & 2 & FedAvg & $0.8565\pm0.0253$ & $0.6881\pm0.0559$ & $0.6354\pm0.0511$ & $0.5683\pm0.1041$ & $0.1614\pm0.0205$ \\
+INCART & 2 & FedAvgM & $0.8480\pm0.0324$ & $0.7045\pm0.0257$ & $0.4730\pm0.1807$ & $0.4516\pm0.1016$ & $0.2769\pm0.1492$ \\
+INCART & 2 & FedProx & $0.8905\pm0.0226$ & $0.7719\pm0.0318$ & $0.4416\pm0.0827$ & $0.4781\pm0.0326$ & $0.2230\pm0.0284$ \\
+INCART & 2 & FedAdam & $0.8576\pm0.0396$ & $0.7630\pm0.0726$ & $0.1373\pm0.1264$ & $0.5045\pm0.0675$ & $0.4369\pm0.1441$ \\
+INCART & 3 & FedAvg & $0.7389\pm0.0370$ & $0.7991\pm0.0297$ & $0.3355\pm0.0634$ & $0.2050\pm0.0768$ & $0.2330\pm0.0250$ \\
+INCART & 3 & FedAvgM & $0.8113\pm0.0388$ & $0.8484\pm0.0275$ & $0.2970\pm0.1313$ & $0.4461\pm0.0825$ & $0.2922\pm0.0598$ \\
+INCART & 3 & FedProx & $0.7641\pm0.0165$ & $0.8242\pm0.0200$ & $0.2749\pm0.0263$ & $0.3052\pm0.0142$ & $0.2173\pm0.0131$ \\
+INCART & 3 & FedAdam & $0.8989\pm0.0409$ & $0.9000\pm0.0578$ & $0.3539\pm0.3067$ & $0.6155\pm0.1459$ & $0.2755\pm0.1328$ \\
+INCART & 4 & FedAvg & $0.5968\pm0.0317$ & $0.4654\pm0.0369$ & $0.0370\pm0.0883$ & $0.0241\pm0.0118$ & $0.3994\pm0.0247$ \\
+INCART & 4 & FedAvgM & $0.5650\pm0.1012$ & $0.4087\pm0.0617$ & $0.0144\pm0.1696$ & $0.0275\pm0.2158$ & $0.5153\pm0.1066$ \\
+INCART & 4 & FedProx & $0.7382\pm0.0318$ & $0.5099\pm0.0322$ & $0.2169\pm0.0691$ & $0.3540\pm0.1330$ & $0.3092\pm0.0535$ \\
+INCART & 4 & FedAdam & $0.6703\pm0.0870$ & $0.4493\pm0.0561$ & $0.0558\pm0.0815$ & $0.2060\pm0.1663$ & $0.4378\pm0.2106$ \\
+INCART & 5 & FedAvg & $0.7667\pm0.0286$ & $0.7656\pm0.0274$ & $0.3543\pm0.0535$ & $0.3489\pm0.0569$ & $0.2156\pm0.0173$ \\
+INCART & 5 & FedAvgM & $0.7067\pm0.0321$ & $0.7316\pm0.0273$ & $0.2899\pm0.1360$ & $0.3279\pm0.0658$ & $0.3098\pm0.0536$ \\
+INCART & 5 & FedProx & $0.8382\pm0.0552$ & $0.8469\pm0.0362$ & $0.3726\pm0.1780$ & $0.4540\pm0.1395$ & $0.2014\pm0.0245$ \\
+INCART & 5 & FedAdam & $0.8184\pm0.0749$ & $0.7478\pm0.0897$ & $0.1101\pm0.1907$ & $0.5643\pm0.0940$ & $0.4734\pm0.1161$ \\
+\end{longtable}
+\end{document}

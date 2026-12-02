@@ -1,0 +1,18 @@
+{
+  "audit_sha256": "e973a1d9b703b464cfeb99192b5e7e750af6b1da00192f669d0b8ea708676fe0",
+  "canonical_code_hash": "0b9f67ac5d30270b791053942be0ec09af31fafe6da585af5b9d4b5620a27cf1",
+  "canonical_data_id": "9d68265b9e8940c9c1b1",
+  "data_ids": [
+    "2bbb670bef526e446d0a",
+    "dfbd74751db0fba2b365",
+    "845245a9439b4ff3cecb",
+    "5727b02f2fe75ceb6acc",
+    "62b26ce88cebe522421e"
+  ],
+  "fork_code_hash": "6c6553148f204b3606aeab9678079d6a1d5dda20924d25fdd8debebbb3cc14f3",
+  "full_array_hashes_verified": true,
+  "run_count": 60,
+  "run_plan_sha256": "71510c1c0389f05a70d86b0b7fc8fc8de265b5710d3b7679b105122b5891d18a",
+  "status": "PASS",
+  "training_started": false
+}

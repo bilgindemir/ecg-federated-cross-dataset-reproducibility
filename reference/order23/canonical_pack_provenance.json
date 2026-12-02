@@ -1,0 +1,23 @@
+{
+  "test": {
+    "data_id": "9d68265b9e8940c9c1b1",
+    "index_sha256": "3b2f1e071e192aaeed50ba1c2de2867131d69efbd1f718a866834f87b2ef0de6",
+    "n": 15548,
+    "scope": "test",
+    "x_sha256": "dd67ea171ca54eedf685f1d1c41092571d3522c1ee7b507683362ce808638621"
+  },
+  "train": {
+    "data_id": "9d68265b9e8940c9c1b1",
+    "index_sha256": "fbed7f3a3e7bffdd46410469931f6fa4fac718d1bab217b5e51ef0df562f2a9e",
+    "n": 65056,
+    "scope": "train",
+    "x_sha256": "ace02361905a40529b936a4cfded18675ace37350c1ed2e692a3dca1c7d92fe6"
+  },
+  "val": {
+    "data_id": "9d68265b9e8940c9c1b1",
+    "index_sha256": "5ecdc8d2be6cdef517fda950ea1427d2c31057071f8181241386e16177b33417",
+    "n": 14815,
+    "scope": "val",
+    "x_sha256": "8fcf9a000c64585be94c1ecc978d846ef24a09de0a6fc38c716dbcd2ffbc8b9d"
+  }
+}

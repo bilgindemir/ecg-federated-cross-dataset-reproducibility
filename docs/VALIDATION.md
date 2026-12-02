@@ -18,3 +18,9 @@ Re-run `python -m pytest -q` and `python scripts/verify_reference.py` locally. A
 ## Supplementary implementation checks
 
 Additional tests cover observed-extremum plateaus, patient-removal masks, exact patient-vector permutation against brute-force ROC-AUC enumeration (including tied scores), bootstrap determinism, complete pairwise seed coverage, and the calibration-audit threshold rule. Core training and primary reference outputs remain unchanged. These software checks do not represent a new full-dataset execution of the supplementary analyses.
+
+## Five-partition INCART sensitivity analysis
+
+From the repository root, `python scripts/verify_order23.py --evidence` checks the five patient rotations, 60 run histories, selected checkpoint identities, threshold and prediction hashes, and all 279 rows printed in Supplementary Tables S2–S6. The same command checks the 11 frozen CSVs against their original inventory and all 565 files inside the run and partition archives against the [member checksums](../reference/order23/evidence_inventory.csv).
+
+`python scripts/build_order23_publication.py` reconstructs the five LaTeX sources from the frozen CSV rows and verifies byte equality. The [study documentation](../reference/order23/README.md) gives the PDF build command and publication fingerprints.
