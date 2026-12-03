@@ -1,0 +1,51 @@
+ORDER #23 — STEP 21.8.5F — INDEPENDENT CONSOLIDATED EVIDENCE GATE
+Date: 2026-12-03
+Result: PASS (consolidated evidence review; not a fresh Colab execution of A–F)
+
+Notebook: Incart_patient_disjoint_splits (1)(1).ipynb
+Notebook SHA-256: 0cab5f09986133858f69ddea8e2cb373219055107b8654d2e1b39ced82b1c44d
+Manuscript: Pasted text(20261203-113241).txt
+Manuscript SHA-256: 275c2050a9b7ebf1f5e9c3f2f46fe5bd2518189ea8ec1a3090db30cb62c67ec8
+Manuscript bytes: 174795
+
+SAVED NOTEBOOK EVIDENCE (outputs inspected; cells not rerun)
+Cell 65: STEP 21.8.5A: PASS
+Cell 66: STEP 21.8.5B: PASS
+Cell 67: STEP 21.8.5C: PASS
+Cell 68: STEP 21.8.5D: PASS
+Source artifacts: 25/25 (recorded)
+Supplementary CSVs: 11/11, 739 rows (recorded)
+Publication panels: 8/8, 279 rows (recorded)
+PDFs: 5/5, 13 pages, compiled text equal, no overflow (recorded)
+
+FRESH CHECKS: UPLOADED LATEX AGAINST TAGGED PUBLICATION INVENTORY
+S2.tex: PASS | 3107 bytes | SHA-256 1933aa19334b08b6b3af7cfddb8ed6f068608f49bfa2806c05aa61a0728d6147
+S3.tex: PASS | 6309 bytes | SHA-256 a76b05b7ecf9ad15cad0c5ffeda61a86059ffa70773a58c993e6aac696eae570
+S4.tex: PASS | 7674 bytes | SHA-256 f1e554e79b8616579cb1463943e955979b17f17b8c19fbd878ebc3ba85a41fe3
+S5.tex: PASS | 16357 bytes | SHA-256 82a1defaae4b0cf11449afe128d930ac60777a0ef374aa3260ec4ad41e604c79
+S6.tex: PASS | 3701 bytes | SHA-256 2c16194539209d8fb81231af9aaf7e6409518662e3b3c0faa7f43725e85d2685
+
+FRESH CHECKS: MANUSCRIPT REFERENCES
+S2: exactly one occurrence — PASS
+S3-S4: exactly one occurrence — PASS
+S5: exactly one occurrence — PASS
+S6: exactly one occurrence — PASS
+S1: present — PASS
+
+ARCHIVAL EVIDENCE (repository records reviewed; not a new full-archive execution)
+Tag: v1.1.0
+Commit: 1d3358ca33c5f4d93c9d122c9696b29cf0309e54
+DOI: 10.5281/zenodo.24757382
+Published 2026-12-02
+Repository record reports 404 deposited files matched tag and ZIP checksum.
+Repository verification instructions cover 565 archived members and 65 archives.
+
+https://github.com/bilgindemir/ecg-federated-cross-dataset-reproducibility/blob/v1.1.0/reference/order23/supplementary/publication_v1/publication_inventory.csv
+https://github.com/bilgindemir/ecg-federated-cross-dataset-reproducibility/blob/v1.1.0/docs/VALIDATION.md
+https://github.com/bilgindemir/ecg-federated-cross-dataset-reproducibility/blob/main/docs/releases/v1.1.0.md
+https://doi.org/10.5281/zenodo.24757382
+
+LIMITATIONS
+A–D were not rerun; saved outputs were inspected. Original Drive files, PDFs, raw predictions, Zenodo ZIP and checkpoints were not independently rehashed in this execution. Repository verification statements are reported evidence, not a fresh run of repository scripts. The manuscript checked is the uploaded version before the proposed DOI/citation update; the latest locally edited version has not been supplied. No new model training, inference, artifact regeneration, or original file changes were performed. This report records independent consolidated verification, not an executed Colab 21.8.5F cell. If the original notebook-specific gate is required, it remains unexecuted.
+
+STEP 21.8.5F — CONSOLIDATED EVIDENCE GATE: PASS

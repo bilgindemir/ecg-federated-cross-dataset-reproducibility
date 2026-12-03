@@ -25,4 +25,4 @@ From the repository root, `python scripts/verify_order23.py --evidence` checks t
 
 `python scripts/build_order23_publication.py` reconstructs the five LaTeX sources from the frozen CSV rows and verifies byte equality. The [study documentation](../reference/order23/README.md) gives the PDF build command and publication fingerprints.
 
-The [v1.1.0 release record](releases/v1.1.0.md) documents the comparison of the Zenodo deposit with the tagged Git commit and the status of the final Colab check.
+The [v1.1.0 release record](releases/v1.1.0.md) documents the comparison of the Zenodo deposit with the tagged Git commit and the independent acceptance of Step 21.8.5F on 3 December 2026.

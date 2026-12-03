@@ -12,7 +12,7 @@ The 40 validation-selected canonical checkpoints are available for evaluation, w
 
 The [manuscript table index](docs/TABLES.md) links each table to its configuration, command, or reference data. The [frozen canonical source snapshot](reference/source/canonical/ecg_revision) matches the source fingerprint recorded for all 40 primary runs.
 
-Version 1.1.0 archives Supplementary Tables S1–S6 and their supporting data. The final Colab check for the five-partition INCART analysis (Step 21.8.5F) is awaiting confirmation. See the [release and verification record](docs/releases/v1.1.0.md).
+Version 1.1.0 archives Supplementary Tables S1–S6 and their supporting data. An independent review accepted the five-partition INCART analysis evidence on 3 December 2026 (Step 21.8.5F). See the [release and verification record](docs/releases/v1.1.0.md).
 
 ## Repository layout
 
