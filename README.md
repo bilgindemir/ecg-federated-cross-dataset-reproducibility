@@ -12,6 +12,8 @@ The 40 validation-selected canonical checkpoints are available for evaluation, w
 
 The [manuscript table index](docs/TABLES.md) links each table to its configuration, command, or reference data. The [frozen canonical source snapshot](reference/source/canonical/ecg_revision) matches the source fingerprint recorded for all 40 primary runs.
 
+Version 1.1.0 archives Supplementary Tables S1–S6 and their supporting data. The final Colab check for the five-partition INCART analysis (Step 21.8.5F) is awaiting confirmation. See the [release and verification record](docs/releases/v1.1.0.md).
+
 ## Repository layout
 
 ```text
@@ -376,7 +378,7 @@ Manuscript historical timing: centralized five epochs 191.23 s, sequential FL 20
 
 ## Citation and licensing
 
-When using this repository, cite the software version used, the accompanying manuscript, and the dataset publications linked above. The [v1.0.0 Zenodo record](https://doi.org/10.5281/zenodo.24514278) archives the original release. For supplementary results or checkpoints added after v1.0.0, cite the specific Git commit or the later archived release that contains them. See [CITATION.cff](CITATION.cff) for the software citation metadata.
+When using this repository, cite the software version used, the accompanying manuscript, and the dataset publications linked above. The [v1.1.0 Zenodo archive](https://doi.org/10.5281/zenodo.24757382) contains the canonical checkpoints, dense INCART sampling evidence and Supplementary Tables S1–S6. The original release has its own [v1.0.0 Zenodo record](https://doi.org/10.5281/zenodo.24514278). Machine-readable citation details for v1.1.0 are in [CITATION.cff](CITATION.cff).
 
 A code license has not yet been specified. Dataset use remains subject to the respective PhysioNet license and citation requirements.
 

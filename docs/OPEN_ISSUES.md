@@ -32,7 +32,7 @@ Use full-precision reference CSVs when comparing results. The pooled INCART ROC-
 
 ## Citation and license
 
-Version v1.0.0 is archived at [Zenodo](https://doi.org/10.5281/zenodo.24514278). The additional dense-evaluation artifacts are identified by the Git commit containing them. The repository does not specify a separate code license. Dataset licenses and citation requirements remain those of the respective providers.
+The [v1.0.0 Zenodo archive](https://doi.org/10.5281/zenodo.24514278) identifies the original release. The [v1.1.0 Zenodo archive](https://doi.org/10.5281/zenodo.24757382) also contains the dense-evaluation evidence and the five-partition INCART study. The repository does not specify a separate code license. Dataset licenses and citation requirements remain those of the respective providers.
 
 ## Supplementary output precision and threshold conventions
 

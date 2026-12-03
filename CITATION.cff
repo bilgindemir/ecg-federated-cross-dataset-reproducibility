@@ -14,3 +14,7 @@ authors:
   - family-names: Hasan
     given-names: Afan
 repository-code: "https://github.com/bilgindemir/ecg-federated-cross-dataset-reproducibility"
+version: "v1.1.0"
+date-released: 2026-12-02
+doi: "10.5281/zenodo.24757382"
+commit: "1d3358ca33c5f4d93c9d122c9696b29cf0309e54"
